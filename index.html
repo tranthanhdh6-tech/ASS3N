@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Team Galaxy - Profile Card Generator</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Animated Background Stars -->
+    <div class="stars-container">
+      <div class="stars"></div>
+      <div class="stars2"></div>
+      <div class="stars3"></div>
+    </div>
+
+    <!-- Floating Planets Decoration -->
+    <div class="planet planet-1"></div>
+    <div class="planet planet-2"></div>
+    <div class="planet planet-3"></div>
+
+    <div class="container">
+      <!-- Header Section -->
+      <header class="header">
+        <div class="logo">
+          <span class="logo-icon">🚀</span>
+          <span class="logo-text">TEAM GALAXY</span>
+        </div>
+        <h1 class="main-title">Profile Card Generator</h1>
+        <p class="tagline">Build your intergalactic crew</p>
+      </header>
+
+      <!-- Control Panel (Form) -->
+      <section class="control-panel">
+        <div class="panel-header">
+          <div class="panel-light"></div>
+          <h2 class="panel-title">CREW REGISTRATION</h2>
+          <div class="panel-light"></div>
+        </div>
+
+        <div class="form-container">
+          <div class="input-wrapper">
+            <div class="input-group">
+              <label for="nameInput">
+                <span class="label-icon">👤</span>
+                CREW NAME
+              </label>
+              <input
+                type="text"
+                id="nameInput"
+                placeholder="Enter crew member name"
+              />
+              <div class="input-glow"></div>
+            </div>
+
+            <div class="input-group">
+              <label for="positionInput">
+                <span class="label-icon">⚡</span>
+                RANK / POSITION
+              </label>
+              <input
+                type="text"
+                id="positionInput"
+                placeholder="Enter rank or position"
+              />
+              <div class="input-glow"></div>
+            </div>
+
+            <div class="input-group">
+              <label for="imageInput">
+                <span class="label-icon">🖼️</span>
+                HOLOGRAM URL
+              </label>
+              <input
+                type="text"
+                id="imageInput"
+                placeholder="Enter profile image URL"
+              />
+              <div class="input-glow"></div>
+            </div>
+          </div>
+
+          <button class="btn-generate" id="generateBtn">
+            <span class="btn-text">REGISTER CREW</span>
+            <span class="btn-icon">+</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Crew Members Display -->
+      <section class="crew-section">
+        <div class="section-header">
+          <div class="header-line"></div>
+          <h2 class="section-title">
+            <span class="title-icon">👥</span>
+            CREW MANIFEST
+          </h2>
+          <div class="header-line"></div>
+        </div>
+
+        <div class="crew-stats">
+          <div class="stat-box">
+            <span class="stat-label">TOTAL CREW</span>
+            <span class="stat-value" id="cardCount">0</span>
+          </div>
+        </div>
+
+        <div class="cards-grid" id="cardsContainer">
+          <div class="empty-state" id="emptyState">
+            <div class="empty-icon">🛸</div>
+            <h3 class="empty-title">NO CREW MEMBERS YET</h3>
+            <p class="empty-text">
+              Register your first crew member to begin the mission
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <p>© DESIGNED BY THANH TRAN - 2301060063</p>
+      </footer>
+    </div>
+
+    <!-- Music Control Panel -->
+    <div class="music-control">
+      <button class="music-toggle" id="musicToggle">
+        <span class="music-icon">🎵</span>
+      </button>
+      <div class="volume-control" id="volumeControl">
+        <input
+          type="range"
+          min="0"
+          max="100"
+          value="30"
+          class="volume-slider"
+          id="volumeSlider"
+        />
+        <span class="volume-text" id="volumeText">30%</span>
+      </div>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="bgMusic" loop>
+      <source src="whatDouMean.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
